@@ -18,7 +18,7 @@ android {
         minSdk = 31
         targetSdk = 31
         versionCode = 14
-        versionName = "0.1.13"
+        versionName = "0.1.14"
     }
 
     // A real keystore in signing/ signs every build type when it is present, so the
