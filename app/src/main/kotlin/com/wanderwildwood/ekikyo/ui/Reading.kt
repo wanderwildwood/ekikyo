@@ -155,7 +155,7 @@ fun ReadingHead(epochDay: Long, method: String, question: String) {
     ) {
         TextMMD(
             text = "${shortDate(epochDay)} · $method", style = MaterialTheme.typography.labelSmall,
-            textAlign = TextAlign.Center, maxLines = 1,
+            textAlign = TextAlign.Center, maxLines = 2,
         )
         if (question.isNotBlank()) {
             Spacer(Modifier.height(6.dp))
