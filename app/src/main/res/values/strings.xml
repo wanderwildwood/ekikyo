@@ -162,10 +162,13 @@
 
     <string name="settings_title">Settings</string>
     <string name="settings_yarrow">Yarrow-stalk odds</string>
-    <string name="settings_yarrow_note">Cast with the odds of the old yarrow-stalk method instead of three coins. Whole lines then change more often than broken ones.</string>
+    <string name="settings_yarrow_note">Instead of three coins</string>
     <string name="settings_german_text">German text</string>
-    <string name="settings_german_text_note">Richard Wilhelm’s translation of 1924. Off shows James Legge’s English text of 1882.</string>
+    <string name="settings_german_text_note">Off shows Legge’s English</string>
     <string name="settings_guide">Guide</string>
+    <string name="settings_journal">Journal</string>
+    <string name="settings_journal_note">Export and restore</string>
+    <string name="settings_journal_kept">Part could not be read</string>
     <string name="settings_export">Export the journal</string>
     <string name="settings_export_note">Every reading with its date, lines, question and note, as a JSON file saved where you choose.</string>
     <string name="settings_restore">Restore a journal</string>

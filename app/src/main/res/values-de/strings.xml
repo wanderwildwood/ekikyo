@@ -161,10 +161,13 @@
 
     <string name="settings_title">Einstellungen</string>
     <string name="settings_yarrow">Schafgarben-Wahrscheinlichkeiten</string>
-    <string name="settings_yarrow_note">Wirft mit den Wahrscheinlichkeiten der alten Schafgarben-Methode statt mit drei Münzen. Ganze Linien wandeln sich dann häufiger als gebrochene.</string>
+    <string name="settings_yarrow_note">Statt drei Münzen</string>
     <string name="settings_german_text">Deutscher Text</string>
-    <string name="settings_german_text_note">Richard Wilhelms Übersetzung von 1924. Aus zeigt James Legges englischen Text von 1882.</string>
+    <string name="settings_german_text_note">Aus zeigt Legges Englisch</string>
     <string name="settings_guide">Anleitung</string>
+    <string name="settings_journal">Journal</string>
+    <string name="settings_journal_note">Sichern und wiederherstellen</string>
+    <string name="settings_journal_kept">Teils nicht lesbar</string>
     <string name="settings_export">Das Journal exportieren</string>
     <string name="settings_export_note">Jede Lesung mit Datum, Linien, Frage und Notiz als JSON-Datei, gespeichert, wo du willst.</string>
     <string name="settings_restore">Ein Journal wiederherstellen</string>

@@ -46,9 +46,12 @@ fun BarButton(icon: ImageVector, description: String, onClick: () -> Unit) {
     }
 }
 
-/** A row that says what it is and what it is set to, and does something when pressed. */
+/**
+ * A row that says what it is and what it is set to, and does something when pressed.
+ * [opens] is for a row that opens a page: only such a row carries the chevron.
+ */
 @Composable
-fun SettingRow(title: String, value: String?, onClick: (() -> Unit)?) {
+fun SettingRow(title: String, value: String?, opens: Boolean = true, onClick: (() -> Unit)?) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -60,7 +63,7 @@ fun SettingRow(title: String, value: String?, onClick: (() -> Unit)?) {
             TextMMD(text = title, style = MaterialTheme.typography.bodyMedium)
             if (value != null) TextMMD(text = value, style = MaterialTheme.typography.labelSmall)
         }
-        if (onClick != null) Chevron()
+        if (onClick != null && opens) Chevron()
     }
 }
 
